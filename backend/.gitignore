@@ -1,0 +1,43 @@
+# Python bytecode và các file biên dịch
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Môi trường ảo (Virtual Environments)
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+
+# Biến môi trường (Chứa thông tin nhạy cảm như API Key, Password)
+.env
+.flaskenv
+
+# Thư viện và dependencies
+# (Nếu dùng pipenv hoặc poetry, thường sẽ giữ Pipfile.lock hoặc poetry.lock)
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE và biên tập viên
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cơ sở dữ liệu và file log
+*.db
+*.sqlite3
+*.log
+
+# Kiểm thử và Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
